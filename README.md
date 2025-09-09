@@ -163,11 +163,4 @@ docker run -p 4000:4000 ai-code-review
 
 ## 📜 License
 
-MIT License © 2025 \[Your Name]
-
-```
-
----
-
-Do you want me to also make a **shorter version of the README** (like a landing page style with badges and screenshots placeholders) for GitHub, or keep it as this detailed setup guide?
-```
+MIT License © 2025 
